@@ -1,0 +1,1398 @@
+{
+"itemList": [
+	{
+		"gender": "MEN",
+		"category": "WEAR",
+		"delivery": "2025-11-05",
+		"thum": "63--1,63--2",
+		"img": "/detail/63--1,/detail/63--2",
+		"id":"63",
+		"banner": false,
+		"contact": true,
+		"name":"SHIPS",
+		"description": "ドレスジャケットとは異なる趣きを持つ、ハウスタータンを採用したスポーツコート。生地には、ドライなタッチと適度な弾力を備えたブリティッシュウールのツイードを使用。段返りの3つボタン、ハーフライニング、センターフックベント、そして低めに設定したゴージラインなど、クラシックな仕様を随所に取り入れつつ、全体の印象はあくまでカジュアルに仕上げています。現代的にアップデートされたフィット感は、幅広い着こなしに応える柔軟さが魅力。伝統に根ざしながら、今の気分にも自然と寄り添う一着です。",
+		"list": [
+			{
+				"url": "https://www.shipsltd.co.jp/g/g117060034/",
+				"price":"¥55,000",
+				"caution":""
+			}
+		]
+	},
+	{
+		"gender": "MEN",
+		"category": "WEAR",
+		"delivery": "2025-11-05",
+		"thum": "64--1,64--2",
+		"img": "/detail/64--1,/detail/64--2",
+		"id":"64",
+		"banner": false,
+		"contact": true,
+		"name":"THOMSON",
+		"description": "1946年にアメリカで創業し、チノパンの代名詞的存在としてアイビーブームを牽引してきた老舗ブランド〈THOMSON（トムソン）〉に別注したトラウザーズ。SHIPSを象徴するオリジナルのハウスタータンのツイード生地を採用し、イギリスのパレードパンツを着想源に、構築的かつ迫力のあるワイドシルエットへと落とし込みました。縫製は、国内でも屈指の技術を誇るドレススラックス専門工場が担当。ミリタリー由来の背景を持ちながらも、仕立ての美しさと素材使いによって、上品で洗練された一本に仕上がっています。クラシックな要素とモダンな感性が調和した、大人のためのパンツです。",
+		"list": [
+			{
+				"url": "https://www.shipsltd.co.jp/g/g113170191/",
+				"price":"¥39,600",
+				"caution":""
+			}
+		]
+	},
+	{
+		"gender": "MEN",
+		"category": "WEAR",
+		"delivery": "2025-11-05",
+		"thum": "65--1,65--2",
+		"img": "/detail/65--1,/detail/65--2",
+		"id":"65",
+		"banner": false,
+		"contact": true,
+		"name":"grown & sewn",
+		"description": "ラルフ ローレンでメンズディレクターを務めたロブ・マグネス氏によって、2010年にNYで誕生したパンツ専業ブランド〈grown & sewn（グロウン＆ソーン）〉。同年トライベッカに直営店を構え、日本にも上陸。ラギッドなアメリカンプロダクトに上品なシルエットを融合させたコレクションは、世代を問わず支持されています。50周年を記念してセレクトしたのは、ブランドの真骨頂であるベーシックなチノパンツ。構築的なワイドシルエットに、光沢とコシを備えた肉厚のコールドマーセライズコットンを採用し、タイムレスな魅力を宿す一本に仕上げました。",
+		"list": [
+			{
+				"url": "https://www.shipsltd.co.jp/g/g113132654/",
+				"price":"¥37,400",
+				"caution":""
+			}
+		]
+	},
+	{
+		"gender": "WOMEN",
+		"category": "GOODS",
+		"delivery": "2025-08-27",
+		"thum": "66--1,66--2",
+		"img": "/detail/66--1,/detail/66--2",
+		"id":"66",
+		"banner": false,
+		"contact": true,
+		"name":"WHITE FIELD",
+		"description": "カバーオールとリンクする、ユニークな世界観をのせて。〈WHITE FIELD（ホワイト フィールド）〉の創設地と創設年、当時の広告やマークを組み合わせ、メモリアルジャケット風に仕上げたカバーオールのデザインをキャップにも落とし込みました。異素材であるコーデュロイとスエード調の切り替えが、クラシックと新しさを共存させるアクセントに。ノスタルジーとユーモアを、キャップひとつで楽しめます。",
+		"list": [
+			{
+				"url": "https://www.shipsltd.co.jp/g/g318550195/",
+				"price":"¥7,920",
+				"caution":""
+			}
+		]
+	},
+	{
+		"gender": "KIDS",
+		"category": "WEAR",
+		"delivery": "2025-08-05",
+		"thum": "1--1,1--2",
+		"img": "/detail/1--1,/detail/1--2",
+		"id":"1",
+		"banner": false,
+		"contact": true,
+		"name":"SHIPS",
+		"description": "SHIPS KIDSから、柔らかなカットソー素材を使った中綿キルト仕様のスタジアムジャンバーが登場。レタージャケットと呼ばれるように、左胸にはSHIPSの頭文字をかたどったモコモコのワッペンを、バックスタイルには50周年を記念したデザインとして、“Be Brave, Be Kind, Be You”（勇敢に、やさしく、自分らしく）というメッセージとSHIPSの設立年“1975”がフェルト刺繍で刻まれています。動きやすく、ユニセックスで着られるカラー展開も魅力。どんなシーンでも自分らしく過ごせる、毎日をそっと応援するような一着です。",
+		"list": [
+			{
+				"url": "https://www.shipsltd.co.jp/g/g514000267/",
+				"price":"¥12,650",
+				"caution":"90cm"
+			},
+			{
+				"url": "https://www.shipsltd.co.jp/g/g514000268/",
+				"price":"¥13,750",
+				"caution":"100〜130cm"
+			},
+			{
+				"url": "https://www.shipsltd.co.jp/g/g514000269/",
+				"price":"¥14,850",
+				"caution":"140〜160cm"
+			}
+		]
+	},
+	{
+		"gender": "KIDS",
+		"category": "GOODS",
+		"delivery": "2025-08-21",
+		"thum": "2--1,2--2",
+		"img": "/detail/2--1,/detail/2--2",
+		"id":"2",
+		"banner": false,
+		"contact": true,
+		"name":"SHIPS",
+		"description": "クラシックなスタジアムジャンバーのムードを、軽やかなツイル素材でキッズサイズのキャップに落とし込みました。フロントには、“Be Brave, Be Kind, Be You”。――勇敢に、やさしく、自分らしく。そんなメッセージとともに、SHIPSが歩みをはじめた“1975”の数字をあしらいました。ネイビー×ホワイトのコンビネーションは、どこかプレッピーで、どこか自由。バックには小さくロゴ刺繍を忍ばせて、後ろ姿にも遊び心を。日々の冒険にそっと寄り添いながら、スタイルのなかに小さな意思を添えてくれるキャップです。",
+		"list": [
+			{
+				"url": "https://www.shipsltd.co.jp/g/g518540273/",
+				"price":"¥4,950",
+				"caution":""
+			}
+		]
+	},
+	{
+		"gender": "KIDS",
+		"category": "WEAR",
+		"delivery": "2025-08-25",
+		"thum": "3--1,3--2",
+		"img": "/detail/3--1,/detail/3--2",
+		"id":"3",
+		"banner": false,
+		"contact": true,
+		"name":"SHIPS",
+		"description": "上品さと実用性を兼ね備えたSHIPS KIDSのオケージョン・コレクションに、50周年記念で製作された“SHIPS”タータンチェックを用いたアイテムが登場。しなやかでソフトなツイル素材を使用し、裏地なしの軽やかなノーカラージャケット、リラックス感のあるテーパードパンツ、前後で表情の異なるプリーツを施したスカートがラインナップしました。ボトムスはウエストの調節が可能なゴム仕様。キッズにやさしいディテールがデイリーにも活躍します。セットアップとしても着用可能で、メモリアルな日に相応しい特別なアイテムに仕上げました。",
+		"list": [
+			{
+				"url": "https://www.shipsltd.co.jp/g/g517000023/",
+				"price":"¥17,050〜",
+				"caution":"Jacket (90〜160cm)"
+			},
+			{
+				"url": "https://www.shipsltd.co.jp/g/g513100166/",
+				"price":"¥8,470〜",
+				"caution":"Pants (90〜160cm)"
+			},
+			{
+				"url": "https://www.shipsltd.co.jp/g/g513200131/",
+				"price":" ¥7,920〜",
+				"caution":"Skirt (90〜150cm)"
+			}
+		]
+	},
+	{
+		"gender": "MEN,WOMEN,KIDS",
+		"category": "WEAR",
+		"delivery": "2025-09-08",
+		"thum": "4--1,4--2",
+		"img": "/detail/4--1,/detail/4--2",
+		"id":"4",
+		"banner": false,
+		"contact": true,
+		"name":"LAVENHAM",
+		"description": "1969年に設立された英国のファクトリーブランド〈LAVENHAM（ラベンハム）〉。ラブンスターという愛称で親しまれている耐久性と耐水性のあるポリエステル生地に、SHIPSのハウスチェックを採用しました。ラブンスターへのプリントは同ブランドでも初となり、50周年ならではの特別な企画。メンズは完全別注モデルの「KEDINGTON」とベスト型の「THORNHAM」、ウィメンズはクロップド丈の「TEYNHAM」、そしてキッズは定番「CRAYDON」で展開します。",
+		"list": [
+			{
+				"url": "https://www.shipsltd.co.jp/g/g114100107/",
+				"price":"¥82,500",
+				"caution":"Men Jacket"
+			},
+			{
+				"url": "https://www.shipsltd.co.jp/g/g114700069/",
+				"price":"¥48,400",
+				"caution":"Men Vest"
+			},
+			{
+				"url": "https://www.shipsltd.co.jp/g/g314070017/",
+				"price":"¥66,000",
+				"caution":"Women"
+			},
+			{
+				"url": "https://www.shipsltd.co.jp/g/g514070024/",
+				"price":"¥49,500",
+				"caution":"Kids(S〜L)"
+			}
+		]
+	},
+	{
+		"gender": "KIDS",
+		"category": "GOODS",
+		"delivery": "2025-08-28",
+		"thum": "5--1,5--2",
+		"img": "/detail/5--1,/detail/5--2",
+		"id":"5",
+		"banner": false,
+		"contact": true,
+		"name":"SHIPS",
+		"description": "通園・通学からお出かけまで幅広いシーンで活躍する、クラシックで品のある“SHIPS”タータンチェック柄のバックパック。お子さまの年齢や使い方に合わせて選べる、6L（S）と14L（M）の2サイズをご用意しました。リフレクターや取り外し可能なチェストベルト、出し入れしやすいサイドポケットなど、安全性と使いやすさに配慮した機能も充実。小さな背中に寄り添いながら毎日を軽やかに彩る、スタイリッシュなデイリーパートナーに。",
+		"list": [
+			{
+				"url": "https://www.shipsltd.co.jp/g/g519570002/",
+				"price":"¥5,500",
+				"caution":"S"
+			},
+			{
+				"url": "https://www.shipsltd.co.jp/g/g519570003/",
+				"price":"¥6,600",
+				"caution":"M"
+			}
+		]
+	},
+	{
+		"gender": "MEN",
+		"category": "WEAR",
+		"delivery": "2025-09-10",
+		"thum": "6--1,6--2",
+		"img": "/detail/6--1,/detail/6--2",
+		"id":"6",
+		"banner": false,
+		"contact": true,
+		"name":"BARACUTA",
+		"description": "イギリス・マンチェスターのバラクータ社から1930年代に誕生し、現在のスウィングトップの原型となった「G9」。名優スティーブ・マックイーンが愛したアウターとしても知られています。50周年を記念して誕生したのが、60～70年代に展開されていたクラシックG9を希少なイギリス製で再構築した、その名も「G9S」。細かなフレーザータータンの裏地や二段仕様のブランドタグ、襟に取り付けられた“MADE IN ENGLAND”タグなど、細部まで当時のモデルを再現。CLASSIC FITを採用した、今の気分にもフィットする新たな名品です。",
+		"list": [
+			{
+				"url": "https://www.shipsltd.co.jp/g/g114031030/",
+				"price":"¥93,500",
+				"caution":""
+			}
+		]
+	},
+	{
+		"gender": "MEN",
+		"category": "GOODS",
+		"delivery": "2025-10-01",
+		"thum": "7--1,7--2",
+		"img": "/detail/7--1,/detail/7--2",
+		"id":"7",
+		"banner": false,
+		"contact": true,
+		"name":"ETTINGER",
+		"description": "1934年創業の英国王室御用達レザーグッズブランド〈ETTINGER（エッティンガー）〉。定番のカプラシリーズに、同ブランドが70年代に展開していた型押しを“MOROCCO PRINT LEATHER”で再現した別注モデルが登場。小ぶりで不規則なシボの表情とマットな質感が重厚な印象を演出しながら、軽量で傷も付きにくく普段使いに最適。特別な企画に採用されるガーディアンロゴが刻まれ、当時の紺色の箱に入った、スペシャル仕様で展開します。",
+		"list": [
+			{
+				"url": "https://www.shipsltd.co.jp/g/g110000001/",
+				"price":"¥58,300",
+				"caution":"Wallet"
+			},
+			{
+				"url": "https://www.shipsltd.co.jp/g/g110000004/",
+				"price":"¥88,000",
+				"caution":"Long wallet"
+			},
+			{
+				"url": "https://www.shipsltd.co.jp/g/g110000003/",
+				"price":"¥48,400",
+				"caution":"Coin case"
+			},
+			{
+				"url": "https://www.shipsltd.co.jp/g/g110000002/",
+				"price":"¥42,900",
+				"caution":"Card case"
+			}
+		]
+	},
+	{
+		"gender": "MEN",
+		"category": "GOODS",
+		"delivery": "2025-09-01",
+		"thum": "8--1,8--2",
+		"img": "/detail/8--1,/detail/8--2",
+		"id":"8",
+		"banner": false,
+		"contact": true,
+		"name":"Errico Formicola",
+		"description": "25AWシーズンの50周年記念モデルとして展開するジャケットやベストと共通の服地で、スフォデラート（芯なし）仕様のネクタイを別注。上質な英国製フランネルやカシミヤ素材を使った服地ならではのボリュームや立体感を保ちながら、軽快なドレープを見せる絶妙なバランスを実現しました。ブレザーからスーツまで幅広く合わせられ、秋冬シーズンの装いにクラス感と華やかさを演出してくれる一本です。定番的な色柄でありながら、奥行きのあるタイドアップスタイルが完成します。",
+		"list": [
+			{
+				"url": "https://www.shipsltd.co.jp/g/g118200264/",
+				"price":"¥24,200",
+				"caution":"Cashmere"
+			},
+			{
+				"url": "https://www.shipsltd.co.jp/g/g118200265/",
+				"price":"¥22,000",
+				"caution":"Tartan"
+			}
+		]
+	},
+	{
+		"gender": "MEN",
+		"category": "GOODS",
+		"delivery": "2025-09-01",
+		"thum": "9--1,9--2",
+		"img": "/detail/9--1,/detail/9--2",
+		"id":"9",
+		"banner": false,
+		"contact": true,
+		"name":"Tricker’s",
+		"description": "1829年創業の英国ノーザンプトンで最古のシューズファクトリー〈Tricker’s（トリッカーズ）〉が誇る、格式とリラックスを融合させた名作「CHURCHILL」。艶やかなベルベットにSHIPSのエンブレムをあしらった50周年記念にふさわしいスペシャルなモデルを、メンズ・ウィメンズで展開します。時代を超えて受け継がれる同ブランドのクラフトマンシップとSHIPSのトラッドマインドが息づく、存在感のある一足に仕上がりました。<br><br><span>※掲載されている商品の仕様および価格は予告なく変更する場合がございます。</span>",
+		"list": [
+			{
+				"url": "https://www.shipsltd.co.jp/g/g115030533/",
+				"price":"¥132,000",
+				"caution":""
+			}
+		]
+	},
+	{
+		"gender": "MEN",
+		"category": "GOODS",
+		"delivery": "2025-08-20",
+		"thum": "10--1,10--2",
+		"img": "/detail/10--1,/detail/10--2",
+		"id":"10",
+		"banner": false,
+		"contact": true,
+		"name":"Southwick",
+		"description": "1929年に創業したアメリカントラディショナルの真髄〈Southwick（サウスウィック）〉と、SHIPSによる特別なネクタイが登場。“SHIPS”タータン柄のウール素材を使用し、現在もアメリカ国内で生産を続ける老舗ネクタイファクトリーで丁寧に作り上げました。アメリカ東海岸の空気感をまとったクラシックなスタイルに映える一本。SouthwickとSHIPS、両社の歴史が詰まった記念アイテムとして、周年にちなみ限定50本のみの販売です。",
+		"list": [
+			{
+				"url": "https://www.shipsltd.co.jp/g/g118200293/",
+				"price":"¥19,800",
+				"caution":""
+			}
+		]
+	},
+	{
+		"gender": "MEN",
+		"category": "WEAR",
+		"delivery": "2025-09-10",
+		"thum": "11--1,11--2",
+		"img": "/detail/11--1,/detail/11--2",
+		"id":"11",
+		"banner": false,
+		"contact": true,
+		"name":"Barbour",
+		"description": "英国王室御用達の証であるロイヤルワラントを保有する、創業130周年の英国ライフスタイルブランド〈Barbour（バブアー）〉。メンズ・ウィメンズ共通のアニバーサリー企画として登場するのは、裏地に双方のハウスチェックをクレイジーパターンで組み合わせたスペシャルモデル。メンズは定番「BEDALE」をアップデートしたオーバーサイズモデル「OS BEDALE」をベースに、ジップをシルバーに変更し、洗練された印象に仕上げました。",
+		"list": [
+			{
+				"url": "https://www.shipsltd.co.jp/g/g114000371/",
+				"price":"¥61,600",
+				"caution":""
+			}
+		]
+	},
+	{
+		"gender": "MEN",
+		"category": "GOODS",
+		"delivery": "2025-09-22",
+		"thum": "12--1,12--2",
+		"img": "/detail/12--1,/detail/12--2",
+		"id":"12",
+		"banner": false,
+		"contact": true,
+		"name":"HAMILTON",
+		"description": "1892年の創業以来、革新を重ねてきた〈HAMILTON（ハミルトン）〉。その代表作のひとつが、1966年にアメリカ軍へ納入されたミリタリーウォッチを起源とする「カーキ フィールド メカ」。タフさと普遍的なデザインで、今なおアドベンチャーウォッチの象徴として支持を集めています。同モデルが、SHIPS創立50周年を祝うアニバーサリーエディションで登場。「青いまま進む。」のステートメントをもとにSHIPSカラーを採用し、ダイヤルには、1960年代のオリジンモデルを彷彿とさせるヴィンテージロゴを配しました。ケースバックには、“for SHIPS”の文字が刻み込まれています。時を超えて受け継がれる精神と、未来へのメッセージを宿したアニバーサリーピースです。",
+		"list": [
+			{
+				"url": "https://www.shipsltd.co.jp/g/g110300001/",
+				"price":"¥89,100",
+				"caution":""
+			}
+		]
+	},
+	{
+		"gender": "MEN",
+		"category": "GOODS",
+		"delivery": "2025-11-05",
+		"thum": "13--1,13--2",
+		"img": "/detail/13--1,/detail/13--2",
+		"id":"13",
+		"banner": false,
+		"contact": true,
+		"name":"CLARKS ORIGINALS",
+		"description": "2025年、〈CLARKS（クラークス）〉はなんと創業200周年。1825年に英国南西部にあるサマセット州で誕生しました。SHIPS 50周年を記念して別注したのは、時代を超えて愛され続けているアイコンモデル「デザートブーツ」をベースに、英国ムード漂うマッドガードを組み合わせたスペシャル仕様。ボディはSHIPSネイビー、インソールには左右でそれぞれ異なる両社のロゴを配した、伝統と革新が融合した希少なモデルです。",
+		"list": [
+			{
+				"url": "https://www.shipsltd.co.jp/g/g115250013/",
+				"price":"¥30,800",
+				"caution":""
+			}
+		]
+	},
+	{
+		"gender": "MEN",
+		"category": "GOODS",
+		"delivery": "2025-07-14",
+		"thum": "14--1,14--2",
+		"img": "/detail/14--1,/detail/14--2",
+		"id":"14",
+		"banner": false,
+		"contact": true,
+		"name":"SHIPS",
+		"description": "50周年を記念して誕生したオリジナルのタータンチェックが、英国スタイルの長傘と折り畳み傘になって登場。独特のフォルムを生む「谷落ち張り」は、骨と骨の間に美しい谷間を描く伝統技。張り屋歴60年の職人が一張一張、丁寧に仕上げています。傘生地には上質な甲州織を使用。ハンドルと石突には、一本ごとに表情の異なる自然木を採用し、手にした瞬間にその品格が伝わります。傘骨はすべて、日本洋傘振興協議会（JUPA）の基準をクリア。そのうえで中柱を1ミリ太く設計し、剛性と安定性を高め、優れた耐久性と操作性を実現しています。",
+		"list": [
+			{
+				"url": "https://www.shipsltd.co.jp/g/g110200002/",
+				"price":"¥18,700",
+				"caution":"Long"
+			},
+			{
+				"url": "https://www.shipsltd.co.jp/g/g110200003/",
+				"price":"¥17,600",
+				"caution":"Folding"
+			}
+		]
+	},
+	{
+		"gender": "MEN",
+		"category": "WEAR",
+		"delivery": "2025-08-11",
+		"thum": "15--1,15--2",
+		"img": "/detail/15--1,/detail/15--2",
+		"id":"15",
+		"banner": false,
+		"contact": true,
+		"name":"JOHN SMEDLEY",
+		"description": "イギリスのニットウェアブランド〈JOHN SMEDLEY（ジョン スメドレー）〉の名作ポロである「ISIS」をベースに、同ブランド初となる長袖仕様で別注したモデルが登場。70年代当時のロングポイントの襟型や小ぶりな2つ穴ボタンを再現し、通年着用できるアングロインディアンガーゼの素材を採用しました。タグには、ブランドが2世紀にわたり掲げてきたトレードマーク“Jay Bird”が鎮座。50周年記念ならではの希少な一枚です。",
+		"list": [
+			{
+				"url": "https://www.shipsltd.co.jp/g/g116330018/",
+				"price":"¥63,800",
+				"caution":""
+			}
+		]
+	},
+	{
+		"gender": "MEN",
+		"category": "WEAR",
+		"delivery": "2025-09-01",
+		"thum": "16--1,16--2",
+		"img": "/detail/16--1",
+		"id":"16",
+		"banner": false,
+		"contact": true,
+		"name":"Valditaro",
+		"description": "イタリアントラッドを体現するブランドとして長く愛され続けてきた、SHIPSのエクスクルーシブブランド〈Valditaro（ヴァルディターロ）〉。同ブランドらしい3パッチポケットに、50周年を記念したエンブレムとメタルボタンを配したネイビーブレザーが、目付け280gのやや軽量でソフトなフランネルを使用した秋冬素材で登場。軽やかで上品なドレープを見せるのが特徴です。うっすらと入ったヘリンボーンの織り柄に、深みと高級感が漂います。イタリア仕立てのブレザーに、アメリカ製メタルボタンと英国のエンブレム。国境を超えて異なる文化が共鳴する、まさにSHIPSらしい一着です。",
+		"list": [
+			{
+				"url": "https://www.shipsltd.co.jp/g/g117000287/",
+				"price":"¥189,200",
+				"caution":""
+			}
+		]
+	},
+	{
+		"gender": "MEN",
+		"category": "WEAR",
+		"delivery": "2025-09-01",
+		"thum": "17--1,17--2",
+		"img": "/detail/17--1,/detail/17--2",
+		"id":"17",
+		"banner": false,
+		"contact": true,
+		"name":"Valditaro",
+		"description": "カルーゾ社による仕立ての美しさやコストパフォーマンスの高さは、名だたるイタリアブランドの中でも随一といえる〈Valditaro（ヴァルディターロ）〉。50周年を記念して春夏シーズンに登場した2つボタンのスーツが秋冬仕様になりました。目付け270gのやや軽量でソフトなチョークストライプのフランネル素材を使用。細かなピッチ幅がクラシカルなブリティッシュスタイルを感じさせる、一見重厚な印象のスーツですが、生地の柔らかさと仕立ての軽さから、着心地の良さが際立ちます。",
+		"list": [
+			{
+				"url": "https://www.shipsltd.co.jp/g/g117100127/",
+				"price":"¥231,000",
+				"caution":""
+			}
+		]
+	},
+	{
+		"gender": "MEN",
+		"category": "GOODS",
+		"delivery": "2025-09-01",
+		"thum": "18--1,18--2",
+		"img": "/detail/18--1,/detail/18--2",
+		"id":"18",
+		"banner": false,
+		"contact": true,
+		"name":"CROCKETT & JONES",
+		"description": "前シーズン好評だった〈CROCKETT & JONES（クロケット&ジョーンズ）〉とのスペシャルコラボ企画が今季も登場。本企画の最大の特徴である、幻の革・ロシアンカーフを模した米国ホーウィン社によるシェルコードバンRUSSIA/ HATCHを採用する新たなモデルは、クラシックなペニーローファー。「HARVARD2」をベースに、アンライニング仕様で軽やかな履き心地を実現しました。ソールには同ブランドオリジナルの「シティソール」を採用。エレガンスとタフネス、その両方を備えた一足が誕生しました。",
+		"list": [
+			{
+				"url": "https://www.shipsltd.co.jp/g/g115000020/",
+				"price":"¥187,000",
+				"caution":""
+			}
+		]
+	},
+	{
+		"gender": "MEN",
+		"category": "WEAR",
+		"delivery": "2025-09-04",
+		"thum": "19--1,19--2",
+		"img": "/detail/19--1,/detail/19--2",
+		"id":"19",
+		"banner": false,
+		"contact": true,
+		"name":"SHIPS",
+		"description": "SHIPSの歴史の中で伝説的なヒットとなったロゴ入り「トレーナー」。50周年を記念し、当時の型を継承しつつ、和歌山県の老舗工場だけに現存する旧式吊り編み機で、脇線のない丸胴の吊裏毛スウェットシャツを製作しました。1時間に約1メートルしか編めない非効率な手法ながら、糸に余計なテンションをかけず、空気を含んだような柔らかくふっくらとした風合いが生まれます。洗濯を重ねても型崩れしにくく、袖や襟はゴロつきを抑える2本針ステッチ仕上げ。希少性と品質の高さに価値ある一枚です。",
+		"list": [
+			{
+				"url": "https://www.shipsltd.co.jp/g/g112660012/",
+				"price":"¥15,400",
+				"caution":""
+			}
+		]
+	},
+	{
+		"gender": "MEN",
+		"category": "WEAR",
+		"delivery": "2025-09-01",
+		"thum": "20--1,20--2",
+		"img": "/detail/20--1",
+		"id":"20",
+		"banner": false,
+		"contact": true,
+		"name":"SHIPS",
+		"description": "品格のあるハウスタータンを、こだわりの素材でジャケットとパンツに。生地には英式紡績機「BRADFORD SYSTEM」で紡がれた、空気をたっぷりと含んだ軽やかな糸を使用。タテ糸にはSuper100'sメリノウール、ヨコ糸には英式シェットランドを採用し、膨らみとハリを持たせながらも、なめらかな風合いに仕上げました。ジャケットはシングル3つボタン段返り・背抜き仕様、パンツは渡りから膝、裾にかけてきれいなラインを描くテーパードシルエットが特徴のノープリーツ。長く愛されるベーシックな定番デザインにSHIPSらしさが光るモデルです。",
+		"list": [
+			{
+				"url": "https://www.shipsltd.co.jp/g/g117000309/",
+				"price":"¥72,600",
+				"caution":"Jacket"
+			},
+			{
+				"url": "https://www.shipsltd.co.jp/g/g113100648/",
+				"price":"¥26,400",
+				"caution":"Pants"
+			}
+		]
+	},
+	{
+		"gender": "MEN",
+		"category": "WEAR",
+		"delivery": "2025-09-01",
+		"thum": "21--1,21--2",
+		"img": "/detail/21--1,/detail/21--2",
+		"id":"21",
+		"banner": false,
+		"contact": true,
+		"name":"SHIPS",
+		"description": "“「FOX」を所有することは、英国で歴史ある家を持つことに等しい”とまで称され、歴史的な名士たちが愛用した逸話が残っているほどの、高級老舗服地メーカー「FOX BROTHERS」。同社を代表するスーパーファインメリノウール原料のクラシックフランネル（400〜430g/m）で、ネイビー無地と、糸から別注したハウスタータンのジャケットを展開。国内TOPクラスの縫製技術を誇る「FIVE ONE FACTORY」によって丁寧に仕立てたラグジュアリーな一着は、ゴージの緩やかなカーブから美しいロールが描く立体感と力強さを感じるワイドラペルと、構築的でありながらソフトな着用感が特徴です。",
+		"list": [
+			{
+				"url": "https://www.shipsltd.co.jp/g/g117060029/",
+				"price":"¥139,700",
+				"caution":"Solid"
+			},
+			{
+				"url": "https://www.shipsltd.co.jp/g/g117060030/",
+				"price":"¥139,700",
+				"caution":"Tartan"
+			}
+		]
+	},
+	{
+		"gender": "MEN",
+		"category": "WEAR",
+		"delivery": "2025-09-19",
+		"thum": "22--1,22--2",
+		"img": "/detail/22--1,/detail/22--2",
+		"id":"22",
+		"banner": false,
+		"contact": true,
+		"name":"SHIPS",
+		"description": "1772年に英国南西部サマセットのウエリントンで創業した高級老舗服地メーカー「FOX BROTHERS」。250年以上の歴史を持つ英国を代表する名門に糸から別注したクラシックフランネル素材を、ジャケットと同じく、スラックスにも採用しました。ラグジュアリーシリーズで定番モデルの2アウトプリーツ、ベルトループ仕様。1949年創業の国内でトップクラスの専業メーカー「EMINENTO」による仕立てで、深く取ったプリーツと尻グリ、股下のクセ取りが、穿き心地のよさとシルエットの美しさを実現しています。表からは見えない部分にも工夫を凝らした逸品です。",
+		"list": [
+			{
+				"url": "https://www.shipsltd.co.jp/g/g113160099/",
+				"price":"¥46,200",
+				"caution":""
+			}
+		]
+	},
+	{
+		"gender": "MEN",
+		"category": "WEAR",
+		"delivery": "2025-10-01",
+		"thum": "23--1,23--2",
+		"img": "/detail/23--1,/detail/23--2",
+		"id":"23",
+		"banner": false,
+		"contact": true,
+		"name":"SHIPS",
+		"description": "SHIPSオリジナルのコットン×カシミヤのセーター。カジュアルなスウェットシャツのようでいて、カシミヤ特有のヌメリと柔らかな風合いで着心地が優しく、上質な日常着としてラインナップする秋冬シーズンの定番です。今年は50周年を記念して誕生したオリジナルのタータンチェックを載せた一着が登場します。手洗いが可能でウールのセーターよりも扱いやすいので、特別な肌触りを気軽に楽しめます。",
+		"list": [
+			{
+				"url": "https://www.shipsltd.co.jp/g/g116060056/",
+				"price":"¥13,750",
+				"caution":""
+			}
+		]
+	},
+	{
+		"gender": "MEN",
+		"category": "WEAR",
+		"delivery": "2025-10-06",
+		"thum": "24--1,24--2",
+		"img": "/detail/24--1",
+		"id":"24",
+		"banner": false,
+		"contact": true,
+		"name":"Errico Formicola",
+		"description": "1772年に英国南西部サマセットのウエリントンで創業した高級老舗服地メーカー「FOX BROTHERS」製のフランネル生地に、SHIPSのハウスタータンを採用。〈Errico Formicola（エリコ フォルミコラ）〉でジャケットとベストを仕立てました。ナポリらしい曲線が美しく軽快なジャケットは、3パッチポケット仕様でSHIPSらしいトラッドな要素を盛り込んだ新型。柔らかい仕立てながら、英国製フランネルを使った構築的で端正な顔つきです。ベストはジャケットとの2ピースとしてだけでなく、単品でオッドベストとしても着用できるモデルに仕上げました。",
+		"list": [
+			{
+				"url": "https://www.shipsltd.co.jp/g/g117000284/",
+				"price":"¥179,300",
+				"caution":"Jacket"
+			},
+			{
+				"url": "https://www.shipsltd.co.jp/g/g114700066/",
+				"price":"¥49,500",
+				"caution":"Vest"
+			}
+		]
+	},
+	{
+		"gender": "MEN",
+		"category": "WEAR",
+		"delivery": "2025-10-06",
+		"thum": "25--1,25--2",
+		"img": "/detail/25--1,/detail/25--2",
+		"id":"25",
+		"banner": false,
+		"contact": true,
+		"name":"Errico Formicola",
+		"description": "〈Errico Formicola（エリコ フォルミコラ）〉で登場するハウスタータンモデルと同型のジャケット&ベストに、打ち込みのあるカシミヤ素材を採用したヘリンボーンモデル。意志や強さを印象づけるクラシックなヘリンボーン柄を、ラグジュアリーでリラックスした一着に仕上げました。上品なグレーとタイムレスなネイビーの2色で展開します。ネイビーにはSHIPSオリジナルのメタルボタンを取り付けてブレザーとして提案。グレーと同様のホーンボタンが付属するため、付け替えることも可能です。",
+		"list": [
+			{
+				"url": "https://www.shipsltd.co.jp/g/g117000282/",
+				"price":"¥179,300",
+				"caution":"Herringbone jacket"
+			},
+			{
+				"url": "https://www.shipsltd.co.jp/g/g114700065/",
+				"price":"¥85,800",
+				"caution":"Herringbone vest"
+			},
+			{
+				"url": "https://www.shipsltd.co.jp/g/g117000283/",
+				"price":"¥179,300",
+				"caution":"Blazer"
+			}
+		]
+	},
+	{
+		"gender": "MEN,WOMEN",
+		"category": "WEAR",
+		"delivery": "2025-10-13",
+		"thum": "26--1,26--2",
+		"img": "/detail/26--1,/detail/26--2",
+		"id":"26",
+		"banner": false,
+		"contact": true,
+		"name":"LAVENHAM",
+		"description": "キルティングジャケットの代名詞である〈LAVENHAM（ラベンハム）〉。1863年創業の英国老舗服地ブランド「Mallalieus」社と一から製作した美しく高品質なウール生地には、SHIPSのハウスチェックが採用されています。ポリエステル生地とはひと味違う、英国ムードいっぱいのツイーディーな素材感で、秋冬シーズンのアウタースタイルに品格が増す一着です。メンズはSHIPS定番の限定モデル「KEDINGTON」、ウィメンズはクロップド丈でボクシーシルエットの「TEYNHAM」で展開します。",
+		"list": [
+			{
+				"url": "https://www.shipsltd.co.jp/g/g114100108/",
+				"price":"¥93,500",
+				"caution":"Men (Right)"
+			},
+			{
+				"url": "https://www.shipsltd.co.jp/g/g314070016/",
+				"price":"¥79,200",
+				"caution":"Women (Left)"
+			}
+		]
+	},
+	{
+		"gender": "MEN",
+		"category": "WEAR",
+		"delivery": "2025-10-01",
+		"thum": "27--1,27--2",
+		"img": "/detail/27--1",
+		"id":"27",
+		"banner": false,
+		"contact": true,
+		"name":"SHIPS",
+		"description": "SHIPSの冬の定番であるメルトンシリーズ。ウールの世界標準規格のランクで「スーパー原料」（100’s以上）と呼ばれる繊維のなかでも、140’sクラスの糸を使用した上質な生地を採用しているのが特徴です。中でも毎年評判が高いPコートは、ダブルではなくシングルブレストにした汎用性の高さもポイント。今シーズンは、ハウスタータン柄に、ウール90%・シルク10%と、天然素材のみを使用して、さらにリッチにアップデートしました。",
+		"list": [
+			{
+				"url": "https://www.shipsltd.co.jp/g/g114470010/",
+				"price":"¥46,200",
+				"caution":""
+			}
+		]
+	},
+	{
+		"gender": "MEN",
+		"category": "WEAR",
+		"delivery": "2025-10-01",
+		"thum": "28--1,28--2",
+		"img": "/detail/28--1",
+		"id":"28",
+		"banner": false,
+		"contact": true,
+		"name":"SHIPS",
+		"description": "Pコートと同様に、ウールの世界標準規格のランクで「スーパー原料」（100’s以上）と呼ばれる繊維のなかでも140’sクラスの糸を使用した、ハウスタータンのダッフルコート。140’sウールの肌触りの良さや柔らかさに、シルクをブレンドすることによって程よいヌメリや光沢感が加わった、大人のための一着。天然繊維の高級感を最大限に引き出したプレミアムな素材感が、特別なムードを宿す服へと姿を変えて、冬のコートスタイルに高揚感をもたらしてくれます。",
+		"list": [
+			{
+				"url": "https://www.shipsltd.co.jp/g/g114470011/",
+				"price":"¥59,400",
+				"caution":""
+			}
+		]
+	},
+	{
+		"gender": "MEN",
+		"category": "GOODS",
+		"delivery": "2025-10-14",
+		"thum": "29--1,29--2",
+		"img": "/detail/29--1,/detail/29--2",
+		"id":"29",
+		"banner": false,
+		"contact": true,
+		"name":"M.MOWBRAY",
+		"description": "大切な服を美しく保つためのケアに欠かせない、上質な洋服ブラシ。日本の職人技が光る〈紗乃織刷毛（さのはたブラシ）〉をベースに、SHIPSとのダブルネーム刻印とエンブレム入りメタルプレートをあしらった特別仕様です。ハウスタータンのボックス入りで、ギフトにも最適。天然馬毛が繊維の流れを整え、ほこりや花粉を払いながら毛玉も防止します。カシミヤなど繊細な素材にも使えるやさしいタッチで、幅広いウェアに対応。木目の美しいブナ材の持ち手は、滑りにくく握りやすい形状に仕上げられています。木材加工から植毛まで一貫した、丁寧なつくりの一本です。",
+		"list": [
+			{
+				"url": "https://www.shipsltd.co.jp/g/g110400004/",
+				"price":"¥12,650",
+				"caution":""
+			}
+		]
+	},
+	{
+		"gender": "MEN",
+		"category": "GOODS",
+		"delivery": "2025-11-05",
+		"thum": "30--1,30--2",
+		"img": "/detail/30--1,/detail/30--2",
+		"id":"30",
+		"banner": false,
+		"contact": true,
+		"name":"Paraboot",
+		"description": "フランスを代表するシューズブランド〈Paraboot（パラブーツ）〉との特別モデルが登場します。1987年に誕生した代表作「CHAMBORD」に、シボ感のあるブラックのディアスキンを採用。登山靴の意匠を取り入れた武骨さのなかに、上品な余裕や渋さを感じさせる一足に仕上がりました。堅牢なノルヴェイジャン製法と上質で柔らかなレザーが、抜群の足馴染みを実現。スタイルを問わず長く履けるのも魅力です。インソールには50周年記念の証であるエンブレムが刻印されています。",
+		"list": [
+			{
+				"url": "https://www.shipsltd.co.jp/g/g115131079/",
+				"price":"¥99,000",
+				"caution":""
+			}
+		]
+	},
+	{
+		"gender": "MEN",
+		"category": "WEAR",
+		"delivery": "2025-10-20",
+		"thum": "31--1,31--2",
+		"img": "/detail/31--1,/detail/31--2",
+		"id":"31",
+		"banner": false,
+		"contact": true,
+		"name":"Corgi",
+		"description": "英国を代表するニットメーカー〈Corgi（コーギー）〉。ウェールズの地で熟練の職人たちが一点ずつ丁寧に編み立てた豊かな風合いには、英国の気品と本物の価値が宿っています。50周年を記念したアイコニックなセーターには、SHIPS設立当時に展開していたSHIPSロゴや、設立年である“1975”の年号をあしらいました。現在では展開されていない“かかしニット”と呼ばれる平面的な作りが特徴。過去と現在、そして未来をつなぐ、特別な一着です。",
+		"list": [
+			{
+				"url": "https://www.shipsltd.co.jp/g/g116070034/",
+				"price":"¥121,000",
+				"caution":""
+			}
+		]
+	},
+	{
+		"gender": "MEN",
+		"category": "GOODS",
+		"delivery": "2025-07-01",
+		"thum": "32--1,32--2",
+		"img": "/detail/32--1,/detail/32--2",
+		"id":"32",
+		"banner": false,
+		"contact": true,
+		"name":"CROCKETT & JONES",
+		"description": "1880年、英国靴の聖地イギリス・ノーザンプトンで創業した〈CROCKETT & JONES（クロケット&ジョーンズ）〉にタッセルローファーを別注。同ブランドがかつて米国向けに展開していた「KENWOOD」のモデルをベースに、米国ホーウィン社が幻の革・ロシアンカーフを模したシェルコードバンRUSSIA/ HATCHを採用し、ブラック、シガー、ウイスキーの3色で展開します。SHIPSのフィルターを通して、老舗英国ブランドによる靴作りの伝統と哲学で表現されたアメリカンシューズが誕生しました。",
+		"list": [
+			{
+				"url": "https://www.shipsltd.co.jp/g/g115030519/",
+				"price":"¥203,500",
+				"caution":""
+			}
+		]
+	},
+	{
+		"gender": "MEN",
+		"category": "GOODS",
+		"delivery": "2025-07-01",
+		"thum": "33--1,33--2",
+		"img": "/detail/33--1,/detail/33--2",
+		"id":"33",
+		"banner": false,
+		"contact": true,
+		"name":"CROCKETT & JONES",
+		"description": "イギリスの名門シューズブランド〈CROCKETT & JONES（クロケット&ジョーンズ）〉にグルカサンダル「FISHERMAN」を別注。アッパー素材には米国ホーウィン社が幻の革・ロシアンカーフを模したシェルコードバンRUSSIA/HATCHを採用し、ドレスシューズ同様の本格的なグッドイヤーウェルト製法によって、美しいグルカサンダルに仕上がりました。ブラック、シガー、ウイスキーの3色展開。春夏のドレススタイルにエレガントで軽快な足元を演出します。",
+		"list": [
+			{
+				"url": "https://www.shipsltd.co.jp/g/g115330222/",
+				"price":"¥198,000",
+				"caution":""
+			}
+		]
+	},
+	{
+		"gender": "MEN",
+		"category": "GOODS",
+		"delivery": "2025-07-01",
+		"thum": "34--1,34--2",
+		"img": "/detail/34--1,/detail/34--2",
+		"id":"34",
+		"banner": false,
+		"contact": true,
+		"name":"SHIPS",
+		"description": "50周年を記念して製作したオリジナルの紋章が、1767年設立の英国ロンドンを拠点とする刺繍老舗ファクトリー〈HAND & LOCK （ハンド アンド ロック）〉によってエンブレムに。ミリタリーエンブレムや王室の装飾品、ファッションブランドとのコラボレーションでも知られる同ファクトリーの技術が光る刺繍は、クラシックで上品な印象を演出します。ブレザーやジャケットの胸元だけでなく、トートバッグなど身近なアイテムにアレンジするのもおすすめです。",
+		"list": [
+			{
+				"url": "https://www.shipsltd.co.jp/g/g119030011/",
+				"price":"¥19,800",
+				"caution":""
+			}
+		]
+	},
+	{
+		"gender": "MEN",
+		"category": "GOODS",
+		"delivery": "2025-07-01",
+		"thum": "35--1,35--2",
+		"img": "/detail/35--1,/detail/35--2",
+		"id":"35",
+		"banner": false,
+		"contact": true,
+		"name":"SHIPS",
+		"description": "50周年を記念して製作したオリジナルの紋章がメタルボタンになりました。高品質な金属ボタンやメタルアクセサリーの製造で知られている1852年設立のアメリカの老舗メーカー〈Waterbury（ウォーターバリー）〉に依頼。アメリカで最も古い金属ボタンメーカーのひとつであり、長持ちする耐久性と美しいデザインが特徴です。“本物”が味わえる小さな逸品を、この先も受け継がれるものとして展開します。",
+		"list": [
+			{
+				"url": "https://www.shipsltd.co.jp/g/g119030012/",
+				"price":"¥9,900",
+				"caution":""
+			}
+		]
+	},
+	{
+		"gender": "MEN",
+		"category": "GOODS",
+		"delivery": "2025-07-01",
+		"thum": "36--1,36--2",
+		"img": "/detail/36--1,/detail/36--2",
+		"id":"36",
+		"banner": false,
+		"contact": true,
+		"name":"GHURKA",
+		"description": "SHIPSの創業当時から取り扱っている〈GHURKA（グルカ）〉。現在もNYでハンドメイドによる真摯なものづくりを続けている数少ないブランドです。時代を超えたスタイルと機能性を体現する同ブランドの象徴であり、トラファルガー時代のモデルを彷彿とさせるNo.5「エグザミナー」を別注。表地などは当時のまま、裏地はファーストモデルで存在していた幻の無地仕様に。ロゴにはSHIPSネームが刻印されています。50周年にふさわしいプレミアムモデルは、限定50点の展開です。",
+		"list": [
+			{
+				"url": "https://www.shipsltd.co.jp/g/g118433670/",
+				"price":"¥275,000",
+				"caution":""
+			}
+		]
+	},
+	{
+		"gender": "MEN",
+		"category": "GOODS",
+		"delivery": "2025-07-01",
+		"thum": "37--1,37--2",
+		"img": "/detail/37--1,/detail/37--2",
+		"id":"37",
+		"banner": false,
+		"contact": true,
+		"name":"Sperry Top-Sider",
+		"description": "プレッピースタイルの象徴であった〈Sperry Top-Sider（スペリー トップサイダー）〉。デッキシューズの派生として登場したキャンバスオックスフォードを日本製で復刻しました。日本国内では希少となったヴァルカナイズ製法で、熟練の技術によって、70年代の木型をはじめヒールパッチやボックスなどを再現。当時のクラシックなシェイプとディテールを蘇らせました。シンプルでありながら時代を超えて愛され続ける名作。ホワイトとネイビーの2色展開です。",
+		"list": [
+			{
+				"url": "https://www.shipsltd.co.jp/g/g115431320/",
+				"price":"¥18,700",
+				"caution":""
+			}
+		]
+	},
+	{
+		"gender": "MEN",
+		"category": "GOODS",
+		"delivery": "2025-07-01",
+		"thum": "38--1,38--2",
+		"img": "/detail/38--1,/detail/38--2",
+		"id":"38",
+		"banner": false,
+		"contact": true,
+		"name":"TUMI",
+		"description": "現代のトラベラーやビジネスマンにとって欠かせない、機能美を体現したアメリカ発の高級バッグ・ラゲージブランド〈TUMI（トゥミ）〉。今回は「Harrison」シリーズに、通常では使われることのないFXTバリスティックナイロンをのせたスペシャル仕様のアイテムが登場します。ボディカラーは別注の最大の証でもあるSHIPSネイビー、補強パーツなどであしらわれたレザーにはTUMIのオリジンでもあるタンブラウンを採用。創業年が同じだからこそ実現した、唯一無二のバッグです。",
+		"list": [
+			{
+				"url": "https://www.shipsltd.co.jp/g/g118433816/",
+				"price":"¥110,000",
+				"caution":"Backpack"
+			},
+			{
+				"url": "https://www.shipsltd.co.jp/g/g118433817/",
+				"price":"¥105,600",
+				"caution":"Briefcase"
+			}
+		]
+	},
+	{
+		"gender": "MEN",
+		"category": "GOODS",
+		"delivery": "2025-07-01",
+		"thum": "39--1,39--2",
+		"img": "/detail/39--1,/detail/39--2",
+		"id":"39",
+		"banner": false,
+		"contact": true,
+		"name":"ALDEN × MARCEL LASSANCE",
+		"description": "フレンチトラッドを代表するブランドであり、現在はSHIPSがエクスクルーシブで展開する〈MARCEL LASSANCE（マルセル ラサンス）〉。同ブランドがかつて別注して話題となった〈ALDEN（オールデン）〉で、現在では希少なケンドールラストが採用されたプレーントゥとチャッカブーツを復刻。スクエアトゥがミニマルでコンチネンタルな雰囲気を纏ったモデルです。アッパーは言うまでもなくホーウィン社のシェルコードバン。インソールには3社のロゴが刻印され、語り継がれる希少な名品が再び誕生しました。",
+		"list": [
+			{
+				"url": "https://www.shipsltd.co.jp/g/g115230974/",
+				"price":"¥236,500",
+				"caution":"Chukka boots"
+			},
+			{
+				"url": "https://www.shipsltd.co.jp/g/g115131062/",
+				"price":"¥220,000",
+				"caution":"Plain toe"
+			}
+		]
+	},
+	{
+		"gender": "MEN",
+		"category": "GOODS",
+		"delivery": "2025-07-01",
+		"thum": "40--1,40--2",
+		"img": "/detail/40--1,/detail/40--2",
+		"id":"40",
+		"banner": false,
+		"contact": true,
+		"name":"RANCOURT",
+		"description": "アメリカ東海岸のスタイルを追って創業したSHIPSが当時展開していたシューズブランドのモカシンとローファーを、アメリカはメイン州に拠点を置く高品質なハンドメイドシューズメーカー〈RANCOURT（ランコート）〉で別注。オリジナルデザインを忠実に再現しました。モカシンには当時と同じイエローラバーのビブラムソール、ローファーには上質なレザーアウトソールを採用。クラシックなアメリカンスタイルを感じる特別モデルです。",
+		"list": [
+			{
+				"url": "https://www.shipsltd.co.jp/g/g115030531/",
+				"price":"¥79,200",
+				"caution":"Loafers"
+			},
+			{
+				"url": "https://www.shipsltd.co.jp/g/g115030532/",
+				"price":"¥79,200",
+				"caution":"Moccasins"
+			}
+		]
+	},
+	{
+		"gender": "MEN",
+		"category": "GOODS",
+		"delivery": "2025-07-01",
+		"thum": "41--1,41--2",
+		"img": "/detail/41--1,/detail/41--2",
+		"id":"41",
+		"banner": false,
+		"contact": true,
+		"name":"SHIPS",
+		"description": "設立50周年を記念して誕生したオリジナルのタータンチェックを今治製タオルに。やさしいタオル作りに適した今治の軟水を糸や生地に使用し、職人の技術とこだわりによって作られた高品質な生活必需品。さらさらとしたガーゼ面と柔らかいパイル面が表裏で味わえます。毛羽の発生が少なく乾きも早い、便利な一枚。毎日使うものだから、贈り物にもぴったりです。",
+		"list": [
+			{
+				"url": "https://www.shipsltd.co.jp/g/g118600014/?select_color=78",
+				"price":"¥1,760",
+				"caution":"Hand towel"
+			},
+			{
+				"url": "https://www.shipsltd.co.jp/g/g118600015/?select_color=78",
+				"price":"¥2,970",
+				"caution":"Face towel"
+			}
+		]
+	},
+	{
+		"gender": "MEN",
+		"category": "WEAR",
+		"delivery": "2025-07-01",
+		"thum": "42--1,42--2",
+		"img": "/detail/42--1,/detail/42--2",
+		"id":"42",
+		"banner": false,
+		"contact": true,
+		"name":"SCiENCE LONDON × MARCEL LASSANCE",
+		"description": "エスプリが利いた上品なミリタリーコートとして、90年代に一世を風靡した〈MARCEL LASSANCE（マルセル ラサンス）〉の不朽の名作・フィッシュテールパーカ。多くの人を虜にした伝説的な英国ブランド〈SCiENCE LONDON（サイエンス ロンドン）〉によって作られたデザインは当時のまま、SCiENCE LONDONのネームとボタンを配した復刻モデルが登場します。ネイビーの他、ライトベージュ、ベージュ、グレー、ブラックと全5色展開。マスターピースとして評価される、ファン垂涎の一着です。",
+		"list": [
+			{
+				"url": "https://www.shipsltd.co.jp/g/g114100101/",
+				"price":"¥121,000",
+				"caution":""
+			}
+		]
+	},
+	{
+		"gender": "MEN",
+		"category": "GOODS",
+		"delivery": "2025-07-01",
+		"thum": "43--1,43--2",
+		"img": "/detail/43--1,/detail/43--2",
+		"id":"43",
+		"banner": false,
+		"contact": true,
+		"name":"宮脇賣扇庵",
+		"description": "創業は文政6年にまで遡る老舗〈宮脇賣扇庵〉とコラボレーションして製作した京扇子。扇子作りの工程は「仕上がりまでに87回職人の手を通る」と言われるほど細かく分けられ、紙屋、絵付け師、扇骨屋、折師、付け師など、20余りの職人の分業で行われます。そのすべてが熟練職人の手作業で行われ、高品質の京扇子を作りあげています。この歴史と伝統ある京扇子にSHIPSのハウスタータンを採用し、骨のカラーは別注でネイビーに染め上げました。奥ゆかしく風情ある扇子とハウスタータンが共鳴した、どこかモダンな雰囲気が漂う特別な1本です。",
+		"list": [
+			{
+				"url": "https://www.shipsltd.co.jp/g/g118920121/",
+				"price":"¥6,050",
+				"caution":""
+			}
+		]
+	},
+	{
+		"gender": "WOMEN",
+		"category": "GOODS",
+		"delivery": "2025-08-18",
+		"thum": "44--1,44--2",
+		"img": "/detail/44--1,/detail/44--2",
+		"id":"44",
+		"banner": false,
+		"contact": true,
+		"name":"Tricker’s",
+		"description": "1829年創業の英国ノーザンプトンで最古のシューズファクトリー〈Tricker’s（トリッカーズ）〉が誇る、格式とリラックスを融合させた名作「CHURCHILL」。艶やかなベルベットにSHIPSのエンブレムをあしらった50周年記念にふさわしいスペシャルなモデルを、メンズ・ウィメンズで展開します。時代を超えて受け継がれる同ブランドのクラフトマンシップとSHIPSのトラッドマインドが息づく、存在感のある一足に仕上がりました。<br><br><span>※掲載されている商品の仕様および価格は予告なく変更する場合がございます。</span>",
+		"list": [
+			{
+				"url": "https://www.shipsltd.co.jp/g/g315000159/",
+				"price":"¥132,000",
+				"caution":""
+			}
+		]
+	},
+	{
+		"gender": "WOMEN",
+		"category": "WEAR",
+		"delivery": "2025-08-11",
+		"thum": "45--1,45--2",
+		"img": "/detail/45--1,/detail/45--2",
+		"id":"45",
+		"banner": false,
+		"contact": true,
+		"name":"JANE SMITH",
+		"description": "1979年に誕生したSHIPS WOMEN。その着想源となったのは、当時の映画や女優たちの洗練された装いでした。いつの時代も色褪せない往年アイコンのスタイルは、おしゃれのヒントの宝庫。そのひとりであるダイアン・キートンの代表的なスタイリングアイテムのツイードジャケットを、〈JANE SMITH（ジェーンスミス）〉に別注しました。メンズライクなオーバーサイズに、袖裏から覗く裏地のディテールや、左フラップポケットに施した繊細な赤い刺繍が、遊び心とさりげない個性を添えます。",
+		"list": [
+			{
+				"url": "https://www.shipsltd.co.jp/g/g317060019/",
+				"price":"¥74,800",
+				"caution":""
+			}
+		]
+	},
+	{
+		"gender": "WOMEN",
+		"category": "WEAR",
+		"delivery": "2025-08-20",
+		"thum": "46--1,46--2",
+		"img": "/detail/46--1,/detail/46--2",
+		"id":"46",
+		"banner": false,
+		"contact": true,
+		"name":"TICCA",
+		"description": "ブランドを代表する名品・スクエアビッグシャツが特別仕様で登場。ゆったりとしたボクシーシルエットに映える大きめの襟が、程よい存在感を演出。襟元を広く開けて着れば自然に襟が抜け、ボーイッシュな印象がたちまちセンシュアルに。時間をかけて織り上げた、艶やかで品のあるオックスフォード素材にシワになりづらい特殊加工を施すことで、洗いざらしでも上品な表情を保ちます。ジャケットのように羽織りとしても使え、自由なスタイリングで個性を引き立てるタイムレスな一着です。",
+		"list": [
+			{
+				"url": "https://www.shipsltd.co.jp/g/g311160143/",
+				"price":"¥26,400",
+				"caution":""
+			}
+		]
+	},
+	{
+		"gender": "WOMEN",
+		"category": "WEAR",
+		"delivery": "2025-08-04",
+		"thum": "47--1,47--2",
+		"img": "/detail/47--1,/detail/47--2",
+		"id":"47",
+		"banner": false,
+		"contact": true,
+		"name":"Oblada",
+		"description": "SHIPS WOMEN誕生時のミューズのひとり、ダイアン・キートンの洗練されたトラッドスタイルから着想を得て、〈Oblada（オブラダ）〉に別注したベスト。映画『アニー・ホール』でも印象的なベスト姿は彼女のトレードマークとなって、多くのファンに愛されています。ルールにとらわれず自由に装いを楽しむ彼女のように、エフォートレスで凛とした佇まいに大人のエレガンスが漂う一着。Obladaならではのメンズライクなアイテムを女性らしく昇華させた絶妙なバランスが魅力です。",
+		"list": [
+			{
+				"url": "https://www.shipsltd.co.jp/g/g314760022/",
+				"price":"¥39,600",
+				"caution":""
+			}
+		]
+	},
+	{
+		"gender": "WOMEN",
+		"category": "GOODS",
+		"delivery": "2025-08-06",
+		"thum": "48--1,48--2",
+		"img": "/detail/48--1,/detail/48--2",
+		"id":"48",
+		"banner": false,
+		"contact": true,
+		"name":"Oblada",
+		"description": "SHIPS WOMEN誕生時のミューズのひとり、ダイアン・キートンの洗練されたトラッドスタイルから着想を得て、〈Oblada（オブラダ）〉に別注したレザーのネクタイ。映画『アニー・ホール』でも印象的なジャケットとパンツ、そしてネクタイ姿は、彼女の代表的なマニッシュな着こなし。2025年AWシーズンのトレンドでもあるレザーをネクタイで取り入れて、自由に生きるポジティブなマインドをファッションに投影した、アイコニックなスタイルへのオマージュに。",
+		"list": [
+			{
+				"url": "https://www.shipsltd.co.jp/g/g318900027/",
+				"price":"¥19,800",
+				"caution":""
+			}
+		]
+	},
+	{
+		"gender": "WOMEN",
+		"category": "GOODS",
+		"delivery": "2025-08-06",
+		"thum": "49--1,49--2",
+		"img": "/detail/49--1,/detail/49--2",
+		"id":"49",
+		"banner": false,
+		"contact": true,
+		"name":"A VACATION",
+		"description": "ブランドのシグネチャーモデル「TANK」と人気モデル「BREAD M」より、ハウスチェックの“SHIPS”タータン柄を纏った別注アイテムが登場。生地をはじめ、ハンドルやトリムのレザー、テープ使いに至るまでこだわり、一から別注し製作した50周年にふさわしいスペシャルエディションです。収納⼒や機能性に富んだデザインと気品漂うタータン柄が、日常の装いにプレイフルな印象を与えてくれる、あらゆるシーンに寄り添うバッグです。",
+		"list": [
+			{
+				"url": "https://www.shipsltd.co.jp/g/g310001274/",
+				"price":"¥68,200",
+				"caution":"TANK"
+			},
+			{
+				"url": "https://www.shipsltd.co.jp/g/g310001275/",
+				"price":"¥60,500",
+				"caution":"BREAD M"
+			}
+		]
+	},
+	{
+		"gender": "WOMEN",
+		"category": "GOODS",
+		"delivery": "2025-08-22",
+		"thum": "50--1,50--2",
+		"img": "/detail/50--1",
+		"id":"50",
+		"banner": false,
+		"contact": true,
+		"name":"SHIPS",
+		"description": "立体的な刺繍が上品な存在感を放つブローチは、少しの工夫で旬な装いが完成するさりげないアクセサリー。スカーフやジュエリーなども使いながらさまざまなモチーフを気ままにミックスしたり、愛用のバッグに付けたりと、スタイリングの幅も広がるブローチの楽しみ方は自由自在。モチーフにしたのは、50周年記念のオリジナルエンブレム、月桂樹をあしらった定番ロゴ、そしてアンカーマークと40周年記念の際に登場した王冠を組み合わせた全4種。SHIPSの歩みと未来への想いを込めた、特別なアイテムです。",
+		"list": [
+			{
+				"url": "https://www.shipsltd.co.jp/g/g319600036/",
+				"price":"¥3,410",
+				"caution":"Top left"
+			},
+			{
+				"url": "https://www.shipsltd.co.jp/g/g319600038/",
+				"price":"¥3,410",
+				"caution":"Top right"
+			},
+			{
+				"url": "https://www.shipsltd.co.jp/g/g319600037/",
+				"price":"¥2,420",
+				"caution":"Bottom right"
+			},
+			{
+				"url": "https://www.shipsltd.co.jp/g/g319600038/",
+				"price":"¥3,410",
+				"caution":"Bottom left"
+			}
+		]
+	},
+	{
+		"gender": "WOMEN",
+		"category": "WEAR",
+		"delivery": "2025-08-25",
+		"thum": "51--1,51--2",
+		"img": "/detail/51--1,/detail/51--2",
+		"id":"51",
+		"banner": false,
+		"contact": true,
+		"name":"WHITE FIELD",
+		"description": "1950年代を中心にアメリカ、カナダで生産し販売されていた〈WHITE FIELD（ホワイト フィールド）〉。その独特で特徴的なディテールやデザインは、現在でもヴィンテージファンを魅了しています。ミリタリーチノをベースに別注したのは、SHIPS WOMEN誕生時のミューズのひとり、ダイアン・キートンが主演の不朽の名作、映画『アニー・ホール』で登場するマンハッタンやブルックリンの名所を、前後にプリントで散りばめたデザイン。遊び心のある新しいトラッドスタイルが完成します。",
+		"list": [
+			{
+				"url": "https://www.shipsltd.co.jp/g/g313160148/",
+				"price":"¥23,100",
+				"caution":""
+			}
+		]
+	},
+	{
+		"gender": "WOMEN",
+		"category": "WEAR",
+		"delivery": "2025-08-25",
+		"thum": "52--1,52--2",
+		"img": "/detail/52--1,/detail/52--2",
+		"id":"52",
+		"banner": false,
+		"contact": true,
+		"name":"WHITE FIELD",
+		"description": "〈WHITE FIELD（ホワイト フィールド）〉のアーカイブモデルをベースに、遊び心を加えて仕上げたメンズライクなカバーオール。過去の広告をアレンジしたデザインに、50周年企画でフォーカスするダイアン・キートンの代表作『アニー・ホール』をインスピレーションソースとした文言やイラストをプリントし、メモリアルジャケット風に仕上げました。細畝のコーデュロイが、懐かしくも新しい佇まい。全体にプリントを施した、どこから見ても楽しい一着です。",
+		"list": [
+			{
+				"url": "https://www.shipsltd.co.jp/g/g317960002/",
+				"price":"¥25,300",
+				"caution":""
+			}
+		]
+	},
+	{
+		"gender": "WOMEN",
+		"category": "WEAR",
+		"delivery": "2025-08-18",
+		"thum": "53--1,53--2",
+		"img": "/detail/53--1,/detail/53--2",
+		"id":"53",
+		"banner": false,
+		"contact": true,
+		"name":"O’Neil of Dublin",
+		"description": "1956年の創業以来、アイルランドの首都ダブリンでキルト製品を手がける名門ファクトリー。現在も歴史あるテンプルバー地区で、伝統的な製法により丁寧に織り上げられています。その確かなクラフトマンシップとアイルランドの伝統に敬意を込めつつ現代的な感性を加えた特別なキルトスカートを別注。しなやかなウーステッドウール100％に、SHIPSオリジナルのハウスタータンを採用した「FASHION KILT」は、流行に左右されない本物志向のアイテムです。",
+		"list": [
+			{
+				"url": "https://www.shipsltd.co.jp/g/g313260296/",
+				"price":"¥36,300",
+				"caution":""
+			}
+		]
+	},
+	{
+		"gender": "WOMEN",
+		"category": "GOODS",
+		"delivery": "2025-08-12",
+		"thum": "54--1,54--2",
+		"img": "/detail/54--1,/detail/54--2",
+		"id":"54",
+		"banner": false,
+		"contact": true,
+		"name":"J&M DAVIDSON",
+		"description": "女性の日常のあらゆるシーンを彩る“エブリデイ・ラグジュアリー”を提供するブランド〈J&M DAVIDSON（J&M デヴィッドソン）〉。そのアイコンバッグである「CARNIVAL」をよりシンプルに表現した「ANNIVERSARY CARNIVAL」が、50周年を記念したSHIPSのネイビーカラーで登場。洗練されたディテールと上質な素材に、控えめながらも際立つ美しさ。それは、持つ人の佇まいに静かな自信と華やぎを添えてくれます。ずっと大切にしたいエレガンスを描くための、マイ・イットバッグに。",
+		"list": [
+			{
+				"url": "https://www.shipsltd.co.jp/g/g310001251/",
+				"price":"¥148,500",
+				"caution":""
+			}
+		]
+	},
+	{
+		"gender": "WOMEN",
+		"category": "WEAR",
+		"delivery": "2025-09-01",
+		"thum": "55--1,55--2",
+		"img": "/detail/55--1,/detail/55--2",
+		"id":"55",
+		"banner": false,
+		"contact": true,
+		"name":"Barbour",
+		"description": "英国王室御用達の証であるロイヤルワラントを保有する、創業130周年の英国ライフスタイルブランド〈Barbour（バブアー）〉から、メンズ・ウィメンズ共通のアニバーサリー企画となる、裏地に双方のハウスチェックをクレイジーパターンで組み合わせたスペシャルモデルが登場。ウィメンズではフライフィッシング用として考案されたショート丈の「SPEY」をベースに、ジップはゴールドを用いて、メンズライクな表情のジャケットに女性らしいニュアンスを添えて仕上げました。",
+		"list": [
+			{
+				"url": "https://www.shipsltd.co.jp/g/g314060178/",
+				"price":"¥58,300",
+				"caution":""
+			}
+		]
+	},
+	{
+		"gender": "WOMEN",
+		"category": "WEAR",
+		"delivery": "2025-11-03",
+		"thum": "56--1,56--2",
+		"img": "/detail/56--1,/detail/56--2",
+		"id":"56",
+		"banner": false,
+		"contact": true,
+		"name":"PYRENEX",
+		"description": "フランスを代表するダウンブランド〈PYRENEX（ピレネックス）〉の人気モデル「ARTNEY」をショート丈にアレンジ。全体的に施されたピッチ幅の広いステッチが、程よい立体感と存在感を演出します。シグネチャーであるブランドワッペンやジップは同系色でまとめ、落ち着いたトーンに仕上げることで、幅広いスタイルに馴染むデザインに。フィルパワーは850flpと、スペックもパーフェクト。ミニマルでありながら上品な佇まいが魅力の、大人のためのアウターです。",
+		"list": [
+			{
+				"url": "https://www.shipsltd.co.jp/g/g314070019/",
+				"price":"¥77,000",
+				"caution":""
+			}
+		]
+	},
+	{
+		"gender": "WOMEN",
+		"category": "GOODS",
+		"delivery": "2025-10-13",
+		"thum": "57--1,57--2",
+		"img": "/detail/57--1,/detail/57--2",
+		"id":"57",
+		"banner": false,
+		"contact": true,
+		"name":"Paraboot",
+		"description": "フランスを代表するシューズブランド〈Paraboot（パラブーツ）〉で、メンズコレクションの「REIMS」と同型のレディースモデル「ORSAY」をベースに、女性らしさを引き立てる柔らかな白レザーを使用した特別モデルが登場。すべてが手作業によって仕上げられ、インソールには50周年記念の証であるエンブレムが刻印されたスペシャルな一足。クラシックなローファーに、チロリアンシューズ由来の太いモカシン、分厚いソール、上品で洗練された真っ白なレザーというバランスにエスプリが薫る、永く愛用できる逸品です。",
+		"list": [
+			{
+				"url": "https://www.shipsltd.co.jp/g/g315030187/",
+				"price":"¥99,000",
+				"caution":""
+			}
+		]
+	},
+	{
+		"gender": "WOMEN",
+		"category": "GOODS",
+		"delivery": "2025-07-01",
+		"thum": "58--1,58--2",
+		"img": "/detail/58--1,/detail/58--2",
+		"id":"58",
+		"banner": false,
+		"contact": true,
+		"name":"SHIPS",
+		"description": "毎日身に着けられるさりげなく洒落たシグネットリング。50周年を記念して製作したオリジナルの紋章をモチーフとして刻みました。プリミティブな印象でありながら、両サイドの「S」とアンカー（碇）を立体的に彫ってボリュームを出し、アームは細く仕上げた洗練されたデザイン。素材は925シルバーと、K18ゴールドメッキ925シルバー。原型作製から生産、研磨、錬金など全工程を日本で行なったこだわりの一品です。手もとにモダンな知性とタフネスを。",
+		"list": [
+			{
+				"url": "https://www.shipsltd.co.jp/g/g319400193/",
+				"price":"¥25,300",
+				"caution":"Silver"
+			},
+			{
+				"url": "https://www.shipsltd.co.jp/g/g319400197/",
+				"price":"¥27,500",
+				"caution":"Gold"
+			}
+		]
+	},
+	{
+		"gender": "WOMEN",
+		"category": "GOODS",
+		"delivery": "2025-07-01",
+		"thum": "59--1,59--2",
+		"img": "/detail/59--1,/detail/59--2",
+		"id":"59",
+		"banner": false,
+		"contact": true,
+		"name":"manipuri",
+		"description": "50周年を記念して製作されたエンブレムがモチーフのシルクスカーフは、〈manipuri（マニプリ）〉に完全別注したスペシャルなアイテム。熟練の職人によって一版ずつ手捺染（ハンドプリント）で染められ、縁は巧みな技術を要する手巻きで丁寧に仕上げられています。真四角なネイビーのキャンバスに大きくエンブレムを配して、SHIPS WOMENに欠かせないフレンチのエッセンスであるドット柄を組み合わせました。さまざまな使い方で身に着けて欲しい、ヴィンテージのようで現代的なムードが漂う一枚です。",
+		"list": [
+			{
+				"url": "https://www.shipsltd.co.jp/g/g318230174/",
+				"price":"¥22,000",
+				"caution":""
+			}
+		]
+	},
+	{
+		"gender": "WOMEN",
+		"category": "WEAR",
+		"delivery": "2025-07-01",
+		"thum": "60--1,60--2",
+		"img": "/detail/60--1,/detail/60--2",
+		"id":"60",
+		"banner": false,
+		"contact": true,
+		"name":"upper hights",
+		"description": "1979年のSHIPS WOMEN誕生の際にインスパイアされた映画や女優たちのエッセンスを纏う、特別なデニムが登場。ジェーン・バーキンが愛用していたようなヴィンテージデニムをイメージして、ダメージや汚し加工を施し、サイドに切り替えを加えたフレアシルエット。今なお色褪せないファッションアイコンのノンシャランとしたアティテュードと、白Tシャツにブルーデニムの代名詞的スタイルが浮かびます。懐かしさと現代的なスタイルが融合した、脚のラインを美しく引き立たせるこだわりのデニムです。",
+		"list": [
+			{
+				"url": "https://www.shipsltd.co.jp/g/g313100919/",
+				"price":"¥37,400",
+				"caution":""
+			}
+		]
+	},
+	{
+		"gender": "WOMEN",
+		"category": "WEAR",
+		"delivery": "2025-09-15",
+		"thum": "61--1,61--2",
+		"img": "/detail/61--1,/detail/61--2",
+		"id":"61",
+		"banner": false,
+		"contact": true,
+		"name":"TICCA",
+		"description": "SHIPSを象徴するネイビーブレザーが、50周年を記念してトリプルコラボで登場。〈TICCA（ティッカ）〉の定番であるダブルジャケットをベースに、〈manipuri（マニプリ）〉製のオリジナルエンブレム柄の裏地や「S」の刻印ボタンを採用しました。50周年にちなんだ5種類の缶バッジを付属し、端正な顔立ちに女性らしい遊び心を散りばめて。時代を超えて愛されるデザインに特別なエレメンツを擁した一着です。",
+		"list": [
+			{
+				"url": "https://www.shipsltd.co.jp/g/g317060023/",
+				"price":"¥46,200",
+				"caution":""
+			}
+		]
+	},
+	{
+		"gender": "MEN",
+		"category": "WEAR",
+		"delivery": "2025-09-01",
+		"thum": "62--1,62--2",
+		"img": "/detail/62--1",
+		"id":"62",
+		"banner": false,
+		"contact": true,
+		"name":"SHIPS",
+		"description": "1948年創業、イタリア・ビエラ地方の老舗ファブリックメーカー〈Lanificio di Pray（ラニフィーチョ ディ プレイ）〉社の素材を使用したジャケット。メンズジャケット地に定評のある同社が手掛けた4PLYホップサックは、豊かな表情を持ちながらも、軽やかで柔らかな風合いが魅力です。ファブリックの存在感に際立つのは、エンブレムを立体的に型押しし、紺色の樹脂を流し込んだ落ち着きのあるメタルボタン。シングル3つボタンの段返り、背抜き仕立てのベーシックなモデルは、適度なゆとりを持たせたシルエットで、ニットやカットソーとも好相性。汎用性の高いデザインです。",
+		"list": [
+			{
+				"url": "https://www.shipsltd.co.jp/g/g117000307/",
+				"price":"¥70,400",
+				"caution":""
+			}
+		]
+	}
+]
+}

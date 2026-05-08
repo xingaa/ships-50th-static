@@ -1,0 +1,15 @@
+{
+  "framework": "vite",
+  "buildCommand": "npm run build",
+  "outputDirectory": "dist",
+  "rewrites": [
+    {
+      "source": "/pages/sp_50th_anniversary.aspx",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/pages/:path*",
+      "destination": "https://www.shipsltd.co.jp/pages/:path*"
+    }
+  ]
+}
